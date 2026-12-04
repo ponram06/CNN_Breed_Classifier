@@ -77,3 +77,8 @@ utils/
 templates/, static/       Web interface
 translations/             en, hi and ta strings
 ```
+
+
+## Project background
+
+Ponram P worked on this project during Smart India Hackathon 2025. It was originally published in [Mithilesh’s repository](https://github.com/mithileshofficial06/CNN_Breed_Classifier); the original commit history is retained here.
